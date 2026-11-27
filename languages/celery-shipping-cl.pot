@@ -1,0 +1,253 @@
+# Copyright (C) 2026 Celery Software LLC
+# This file is distributed under the GPLv3.
+msgid ""
+msgstr ""
+"Project-Id-Version: Celery Shipping – Comunas de Chile y Envíos Personalizados 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/celery-shipping-cl\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-09-17T02:24:23+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: celery-shipping-cl\n"
+
+#. Plugin Name of the plugin
+#: celery-shipping-cl.php
+msgid "Celery Shipping – Comunas de Chile y Envíos Personalizados"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: celery-shipping-cl.php
+msgid "https://celeryagency.com"
+msgstr ""
+
+#. Description of the plugin
+#: celery-shipping-cl.php
+msgid "Chilean regions and the 346 communes in the WooCommerce checkout, plus a shipping method that charges per commune with an included weight and a per-extra-kilo surcharge."
+msgstr ""
+
+#. Author of the plugin
+#: celery-shipping-cl.php
+msgid "Celery Software LLC"
+msgstr ""
+
+#. Author URI of the plugin
+#: celery-shipping-cl.php
+msgid "https://celeryagency.com/"
+msgstr ""
+
+#: celery-shipping-cl.php:136
+msgid "Settings"
+msgstr ""
+
+#: celery-shipping-cl.php:141
+#: includes/class-shipping-method.php:46
+msgid "Shipping"
+msgstr ""
+
+#: celery-shipping-cl.php:255
+msgid "Celery Shipping CL needs WooCommerce to be installed and active."
+msgstr ""
+
+#: celery-shipping-cl.php:283
+msgid "Celery Shipping CL: the plugin \"Comunas de Chile para WooCommerce\" replaces the Chilean regions with communes, which breaks the dependent commune selector. Please keep only one of the two active."
+msgstr ""
+
+#: celery-shipping-cl.php:288
+msgid "Celery Shipping CL: the plugin \"Comunas de Chile para WooCommerce\" replaces the Chilean regions with communes, which can prevent region-based shipping zones from matching. Please keep only one of the two active."
+msgstr ""
+
+#: includes/class-checkout.php:154
+#: includes/class-checkout.php:228
+msgid "Select a commune"
+msgstr ""
+
+#: includes/class-locale.php:83
+msgid "Commune"
+msgstr ""
+
+#: includes/class-settings.php:42
+msgid "Celery Shipping CL"
+msgstr ""
+
+#: includes/class-settings.php:54
+msgid "Celery Shipping CL — Modules"
+msgstr ""
+
+#: includes/class-settings.php:56
+msgid "Turn each module on or off independently. You can use only the localization part (regions and communes) alongside any other shipping plugin."
+msgstr ""
+
+#: includes/class-settings.php:60
+msgid "Localization module"
+msgstr ""
+
+#: includes/class-settings.php:61
+msgid "Chilean regions and communes in the checkout, with a dependent commune selector. Works with any shipping plugin."
+msgstr ""
+
+#: includes/class-settings.php:67
+msgid "Commune shipping module"
+msgstr ""
+
+#: includes/class-settings.php:68
+msgid "Own shipping method with a per-commune rate, a base cost that covers a given weight, and a surcharge per extra kilo. Turn it off if you use another shipping plugin."
+msgstr ""
+
+#: includes/class-settings.php:78
+msgid "Celery Shipping CL — Uninstall"
+msgstr ""
+
+#: includes/class-settings.php:80
+msgid "Choose what happens to your data when this plugin is deleted from Plugins > Installed Plugins."
+msgstr ""
+
+#: includes/class-settings.php:84
+msgid "When this plugin is deleted"
+msgstr ""
+
+#: includes/class-settings.php:89
+msgid "Keep my shipping rates"
+msgstr ""
+
+#: includes/class-settings.php:90
+msgid "Delete everything, including my shipping rates"
+msgstr ""
+
+#. translators: the two options above are described here, one after the other.
+#: includes/class-settings.php:94
+msgid "<strong>Keep my shipping rates</strong> (default): only this plugin's own settings are removed — that includes the two module toggles above, which go back to their default (both enabled) if you reinstall. Your shipping rates themselves are not touched.<br><strong>Delete everything, including my shipping rates</strong>: this cannot be undone. On top of this plugin's own settings, it permanently deletes the base cost, included weight, per-extra-kilo surcharge, and commune list of every shipping zone rate created by this plugin. Orders and customer addresses are never touched."
+msgstr ""
+
+#: includes/class-shipping-method.php:30
+msgid "Celery — Commune shipping"
+msgstr ""
+
+#: includes/class-shipping-method.php:31
+msgid "Rate for specific communes of Chile, with a base cost that covers a given weight and a surcharge per extra kilo."
+msgstr ""
+
+#: includes/class-shipping-method.php:65
+msgid "Title"
+msgstr ""
+
+#: includes/class-shipping-method.php:67
+msgid "Name the customer sees at checkout."
+msgstr ""
+
+#: includes/class-shipping-method.php:68
+msgid "Home delivery"
+msgstr ""
+
+#: includes/class-shipping-method.php:72
+msgid "Base cost (CLP)"
+msgstr ""
+
+#: includes/class-shipping-method.php:75
+msgid "Shipping cost, without taxes, that already covers the \"Included weight\". For example 3990 for the first 5 kg. Leave it empty and the rate is not offered at all; enter 0 to offer free shipping on purpose."
+msgstr ""
+
+#. translators: %s: weight unit, for example kg.
+#: includes/class-shipping-method.php:85
+#, php-format
+msgid "Included weight (%s)"
+msgstr ""
+
+#: includes/class-shipping-method.php:87
+msgid "Weight already covered by the base cost. Above it, the surcharge per extra kilo applies. Use 0 for no included weight: the surcharge then applies from the first kilo. To make the base cost cover any weight, leave \"Price per extra kilo\" at 0 instead."
+msgstr ""
+
+#: includes/class-shipping-method.php:94
+msgid "Price per extra kilo (CLP)"
+msgstr ""
+
+#: includes/class-shipping-method.php:97
+msgid "Cost for every kilo above the included weight, rounded up. Leave it at 0 to charge no surcharge."
+msgstr ""
+
+#: includes/class-shipping-method.php:103
+msgid "Communes"
+msgstr ""
+
+#: includes/class-shipping-method.php:105
+msgid "This rate is only offered when the destination commune is on this list. Leave it empty to apply to the whole zone."
+msgstr ""
+
+#. translators: %s: weight unit, for example kg.
+#: includes/class-shipping-method.php:110
+#, php-format
+msgid "Maximum weight (%s)"
+msgstr ""
+
+#: includes/class-shipping-method.php:112
+msgid "Hard limit: if the order goes above this weight the rate is NOT offered. Useful to force a quote. Use 0 for no limit."
+msgstr ""
+
+#: includes/class-shipping-method.php:119
+msgid "Tax status"
+msgstr ""
+
+#: includes/class-shipping-method.php:123
+msgid "Taxable"
+msgstr ""
+
+#: includes/class-shipping-method.php:124
+msgctxt "Tax status"
+msgid "None"
+msgstr ""
+
+#: includes/class-shipping-method.php:165
+msgid "Search a commune…"
+msgstr ""
+
+#: includes/class-shipping-method.php:168
+msgid "selected"
+msgstr ""
+
+#: includes/class-shipping-method.php:169
+msgid "Clear all"
+msgstr ""
+
+#. translators: %s: name of a Chilean region.
+#: includes/class-shipping-method.php:209
+#, php-format
+msgid "Select every commune in %s"
+msgstr ""
+
+#. translators: %s: comma separated list of names that are not a valid commune.
+#: includes/class-shipping-method.php:296
+#, php-format
+msgid "These are not valid communes and were not saved: %s"
+msgstr ""
+
+#: includes/class-shipping-method.php:327
+#: includes/class-shipping-method.php:424
+msgid "This field only accepts a single value, not a list."
+msgstr ""
+
+#. translators: 1: valor invalido ingresado, 2: separador de miles, 3: separador decimal.
+#: includes/class-shipping-method.php:360
+#, php-format
+msgid "\"%1$s\" is not a valid amount. Use only digits and the thousand (%2$s) and decimal (%3$s) separators."
+msgstr ""
+
+#. translators: %s: valor invalido ingresado por el usuario.
+#: includes/class-shipping-method.php:383
+#, php-format
+msgid "\"%s\" is not a valid amount: check the position of the thousand and decimal separators."
+msgstr ""
+
+#. translators: %s: valor invalido ingresado por el usuario.
+#: includes/class-shipping-method.php:398
+#, php-format
+msgid "\"%s\" is not a valid amount."
+msgstr ""
+
+#. translators: %s: valor invalido ingresado por el usuario.
+#: includes/class-shipping-method.php:443
+#, php-format
+msgid "\"%s\" is not a valid weight."
+msgstr ""
